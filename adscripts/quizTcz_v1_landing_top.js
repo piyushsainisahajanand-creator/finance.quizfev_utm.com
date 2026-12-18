@@ -2,9 +2,9 @@ window.googletag = window.googletag || { cmd: [] };
 googletag.cmd.push(function () {
   googletag
     .defineSlot(
-      "23330730517/nextlevlplay.in_d2",
+      "23371784599/quizfev.com_d1",
       [
-        [300, 250], [300, 600], [320, 480], [336, 280]
+       [300, 250], [300, 600], [320, 480], [336, 280]
       ],
       "myw-top-1"
     )

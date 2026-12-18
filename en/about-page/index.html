@@ -30,8 +30,12 @@
     <link rel="stylesheet" href="../../assets/css/sideBannner.css" />
 
     <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+  <!-- Display banners: leave as-is when present -->
+  <!-- Click flow: loader + rewarded / interstitial (UTM app + direct) -->
+  <script src="../../adscripts/ad-flow-config.js"></script>
+  <script src="../../adscripts/ad-flow-head.js"></script>
+  <script src="../../adscripts/ad-flow.js"></script>
     <!-- <script src="../../adscripts/quizTcz_v1_anchor.js"></script> -->
-    <script src="../../adscripts/quizTcz_v1_interstial.js"></script>
 
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-B8YGFQP4DE"></script>
@@ -63,17 +67,8 @@
             googletag.display(anchorSlot);
         });
     </script> -->
-    <!-- interstitial_ad -->
-    <script>
-        googletag.cmd.push(() => {
-            // Ensure the first call to display comes after static ad slot
-            // divs are defined. If you do not have any static ad slots, this
-            // call can be made immediately after services are enabled.
-            googletag.display(interstitialSlot);
-        });
-    </script>
-
-    <div class="app_wrapper">
+    <!-- interstitial handled by ad-flow.js -->
+<div class="app_wrapper">
 
         <section class="insuranceSection">
 
@@ -81,11 +76,11 @@
                 <!-- Play Free Games Section -->
                 <div class="section header_sub_pages">
                     <img class="blog_subpost_img"
-                        src="https://finance.nextlevlplay.in/assets/images/footer1_logo.png">
-                    <h2 class="section-title">Finance.Nextlevlplay</h2>
+                        src="https://finance.quizfev.com/assets/images/footer3_logo.png">
+                    <h2 class="section-title">Finance.quizfev</h2>
                     <div class="section-text">
                         <p>
-                            At Finance.Nextlevlplay, we are committed to empowering individuals like you to make
+                            At Finance.quizfev, we are committed to empowering individuals like you to make
                             informed, positive decisions about your health, wealth, and overall well-being. Our goal is
                             to bring you insightful, actionable content that enhances your life in meaningful ways,
                             whether you're looking to improve your fitness, boost your finances, or live a more balanced
@@ -96,10 +91,10 @@
 
                 <!-- Why Choose Section -->
                 <div class="section">
-                    <h2 class="section-title">Why Choose Finance.Nextlevlplay ?</h2>
+                    <h2 class="section-title">Why Choose Finance.quizfev ?</h2>
                     <div class="section-text">
                         <p>
-                            At Finance.Nextlevlplay, we believe in delivering powerful knowledge in a fraction of your
+                            At Finance.quizfev, we believe in delivering powerful knowledge in a fraction of your
                             time. Our blog is designed for busy individuals who want to make smarter decisions in
                             health, finance, and lifestyle without spending hours researching.
                         </p>
@@ -108,10 +103,10 @@
 
                 <!-- About Us Section -->
                 <div class="section">
-                    <h2 class="section-title">About Us - Finance.Nextlevlplay</h2>
+                    <h2 class="section-title">About Us - Finance.quizfev</h2>
                     <div class="section-text">
                         <p>
-                            Welcome to Finance.Nextlevlplay, your go-to resource for quick, reliable, and actionable
+                            Welcome to Finance.quizfev, your go-to resource for quick, reliable, and actionable
                             information on health, finance, and lifestyle! We understand that in today’s fast-paced
                             world, time is precious. That’s why our mission is simple: to provide you with high-quality,
                             expert-backed insights that you can consume in just a few minutes, empowering you to make
@@ -131,11 +126,11 @@
                 <div class="container">
                     <div class="footer-content">
                         <div class="footer-logo">
-                            <a href="https://finance.nextlevlplay.in/index.html">
-                                <img class="mobile-logo" src="https://finance.nextlevlplay.in/assets/images/footer1_logo.png" alt="logo_main">
+                            <a href="https://finance.quizfev.com/index.html">
+                                <img class="mobile-logo" src="https://finance.quizfev.com/assets/images/footer3_logo.png" alt="logo_main">
                             </a>
                             <p class="footer-text">
-                                5 Minutes Insights brings you quick and valuable knowledge on a variety of topics.
+                                Finanace Insights brings you quick and valuable knowledge on a variety of topics.
                                 Accessible anytime, anywhere — no downloads needed, just an internet connection and your
                                 curiosity!
                             </p>
@@ -170,7 +165,7 @@
 
         </section>
         <section class="rightSection">
-            <img src="https://270-finance.fiveminutesgames.com/assets/images/svg/sidePoster.svg" alt="right-section" class="poster-image" loading="lazy" />
+            <img src="/assets/images/home_img.png" alt="right-section" class="poster-image" loading="lazy" />
             <div class="welcomeText">
                 <h4>Comprehensive coverage for life's unexpected moments.</h4>
                 <h4 class="welcomeSubtext">Protect What Matters Most</h4>
@@ -190,6 +185,21 @@
 
     </div>
 
+
+  <div id="adflow-spinner" class="cta-loader hidden" role="status" aria-live="polite" aria-hidden="true">
+    <div class="cta-spinner"></div>
+    <span>Loading…</span>
+  </div>
+  <div id="adflow-popup" class="popup-ad-container support-popup hidden" role="dialog" aria-modal="true" aria-hidden="true" data-empty-title="Reward not available" data-empty-text="No sponsored ad right now — taking you there anyway.">
+    <div class="support-card">
+      <button type="button" class="support-close" data-flow-skip aria-label="Close">&times;</button>
+      <div class="support-emoji">💛</div>
+      <h3 class="support-title" data-flow-title>Support Us</h3>
+      <p class="support-text" data-flow-text>Watch a short sponsored ad to help keep this content free for everyone.</p>
+      <button type="button" class="support-watch" data-flow-watch><i class="fa-solid fa-play"></i> Watch Sponsored Ad</button>
+      <button type="button" class="support-skip" data-flow-skip>No thanks, continue</button>
+    </div>
+  </div>
 </body>
 
 

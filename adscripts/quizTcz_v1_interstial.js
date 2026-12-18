@@ -5,7 +5,7 @@ let interstitialSlot;
 googletag.cmd.push(() => {
   // Define a web interstitial ad slot.
   interstitialSlot = googletag.defineOutOfPageSlot(
-    "/23330730517/nextlevlplay.in_d2",
+    "/23371784599/quizfev.com_d2",
     googletag.enums.OutOfPageFormat.INTERSTITIAL,
   );
 

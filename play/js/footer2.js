@@ -136,7 +136,7 @@ border-bottom:1px solid rgba(255,255,255,0.1);
 
 <div id="footer_line">
 Copyright © 2026
-<a href="/play">finance.nextlevlplay.in</a>
+<a href="/play">finance.quizfev.com</a>
 </div>
 
 </footer>
@@ -147,6 +147,23 @@ Copyright © 2026
 
 customElements.define('footer-component', footer);
 
+/* Shared UTM/Direct ad-flow for all /play pages that include this footer. */
+(function loadPlayAdFlowBoot() {
+  if (window.__adFlowBootLoader) return;
+  window.__adFlowBootLoader = true;
+  var s = document.createElement('script');
+  // Absolute from site root; fallback relative to this script for local folders.
+  var base = '/play/js/';
+  try {
+    var cur = document.currentScript && document.currentScript.src;
+    if (cur) base = cur.replace(/[^/]+$/, '');
+  } catch (e) {
+    /* ignore */
+  }
+  s.src = base + 'ad-flow-boot.js';
+  s.async = false;
+  (document.head || document.documentElement).appendChild(s);
+})();
 
 
 // class footer extends HTMLElement {
@@ -157,12 +174,12 @@ customElements.define('footer-component', footer);
           
 //      <ul class="footer_text">
 //      <li ><h3>About</h3></li>
-//          <li ><a href="https://finance.nextlevlplay.in">Home</a></li>
-//          <li ><a href="https://finance.nextlevlplay.in/about_us.html" >About Us</a></li> 
-//          <li ><a href="https://finance.nextlevlplay.in/adsense_disclaimer.html" >Adsense Disclaimer</a></li>  
-//          <li ><a href="https://finance.nextlevlplay.in/privacy_policy.html" >Privacy Policy </a></li> 
-//          <li ><a href="https://finance.nextlevlplay.in/terms_of_use.html" >Tearms and Condition</a></li>  
-//          <li ><a href="https://finance.nextlevlplay.in/contact_us.html" >Contact US</a></li> 
+//          <li ><a href="https://finance.quizfev.com">Home</a></li>
+//          <li ><a href="https://finance.quizfev.com/about_us.html" >About Us</a></li> 
+//          <li ><a href="https://finance.quizfev.com/adsense_disclaimer.html" >Adsense Disclaimer</a></li>  
+//          <li ><a href="https://finance.quizfev.com/privacy_policy.html" >Privacy Policy </a></li> 
+//          <li ><a href="https://finance.quizfev.com/terms_of_use.html" >Tearms and Condition</a></li>  
+//          <li ><a href="https://finance.quizfev.com/contact_us.html" >Contact US</a></li> 
 //          </ul> 
 //          </div>
 //       <footer>
@@ -175,9 +192,9 @@ customElements.define('footer-component', footer);
 //         <img src="./game_logo/game_logo.png" >
 //       </div>
 //         <div  style="width: 30%;text-align:justify;" id="footer_content"><br/>
-//           <b>finance.nextlevlplay.in</b>
+//           <b>finance.quizfev.com</b>
 //           <br/>
-//           finance.nextlevlplay.in is a completely new platform for the online games lovers. 
+//           finance.quizfev.com is a completely new platform for the online games lovers. 
 //           The best part is that all games available on our website are
 //                free and can be enjoyable on multiple devices, including desktop, mobile phones, tablets, and iPhones or iPads.s    
 //       </div>
@@ -186,17 +203,17 @@ customElements.define('footer-component', footer);
           
 //           <ul class="footer_text">
 //           <li ><h3>About</h3></li>
-//               <li ><a href="https://finance.nextlevlplay.in">Home</a></li>
-//               <li ><a href="https://finance.nextlevlplay.in/about_us.html" >About Us</a></li> 
-//               <li ><a href="https://finance.nextlevlplay.in/adsense_disclaimer.html" >Adsense Disclaimer</a></li>  
-//               <li ><a href="https://finance.nextlevlplay.in/privacy_policy.html" >Privacy Policy </a></li> 
-//               <li ><a href="https://finance.nextlevlplay.in/terms_of_use.html" >Tearms and Condition</a></li>  
-//               <li ><a href="https://finance.nextlevlplay.in/contact_us.html" >Contact US</a></li> 
+//               <li ><a href="https://finance.quizfev.com">Home</a></li>
+//               <li ><a href="https://finance.quizfev.com/about_us.html" >About Us</a></li> 
+//               <li ><a href="https://finance.quizfev.com/adsense_disclaimer.html" >Adsense Disclaimer</a></li>  
+//               <li ><a href="https://finance.quizfev.com/privacy_policy.html" >Privacy Policy </a></li> 
+//               <li ><a href="https://finance.quizfev.com/terms_of_use.html" >Tearms and Condition</a></li>  
+//               <li ><a href="https://finance.quizfev.com/contact_us.html" >Contact US</a></li> 
 //               </ul> </div>
 //         <div  style="width: 5%;"></div>
 //         </div>  
 //         <div id="footer_line" style="width: 100%;">
-//           Copyright- 2023 <a href="https://finance.nextlevlplay.in"  bis_skin_checked="1">finance.nextlevlplay.in</a> &nbsp;&nbsp;&nbsp;&nbsp;
+//           Copyright- 2023 <a href="https://finance.quizfev.com"  bis_skin_checked="1">finance.quizfev.com</a> &nbsp;&nbsp;&nbsp;&nbsp;
 //   </footer> `
 
 //     }
